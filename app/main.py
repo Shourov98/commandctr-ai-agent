@@ -12,6 +12,8 @@ from app.services.import_service import ImportService
 from app.services.product_service import ProductService
 
 
+import utils.transport
+import utils.session
 def create_app() -> FastAPI:
     settings = get_settings()
     app = FastAPI(title=settings.app_name, version=settings.app_version, debug=settings.debug)
